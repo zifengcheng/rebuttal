@@ -65,12 +65,15 @@ Thank you for your insightful comments. We will address your concerns below.
 
 ---
 
-**`W2:`** The experiment results show that base model generally out-performs instruction-tuned model.
+**`W2-1:`** The main results focus primarily on retrieval; tasks such as clustering, STS, and long-document classification are missing.
 
-**`R2:`** As shown in Table 4, the instruction-tuned model outperforms the base model, and our method achieves a larger improvement on the base model than on the instruction-tuned model. This is because the instruction-tuned model has stronger instruction-following capabilities, whereas the base model is less aligned with instructions and therefore relies more on our method to remove condition-irrelevant information.
+**`R2-1:`** 
 
+---
 
+**`W2-2:`** Whether a length of 512 constitutes “long context” is also open to discussion.
 
+**`R2-2:`** The context length of 512 in the main experiments follows the setting adopted by HTP [1]. We also explore performance under longer context lengths in Figure 3(a), and the results demonstrate that our method consistently achieves substantial performance improvements.
 
 ---
 
@@ -98,6 +101,6 @@ Finally, we sincerely appreciate your comments and insightful feedback.
 
 # References
 
-`[1]` Out-of-the-Box Conditional Text Embeddings from Large Language Models, arXiv:2504.16411
+`[1]` Hierarchical Token Prepending: Enhancing Information Flow in Decoder-based LLM Embeddings, ACL 2026
 
 
