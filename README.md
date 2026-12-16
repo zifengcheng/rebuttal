@@ -45,7 +45,45 @@ Finally, we sincerely appreciate your comments and insightful feedback.
 
 Thank you for your insightful comments. We will address your concerns below.
 
+# Weaknesses
+
+**`W1:`** 
+
+**`R1:`** 
+
 ---
+
+**`W2:`** Comparisons with simple token selection methods based on TF-IDF.
+
+**`R2:`** 
+
+---
+
+**`W3 & Q2:`** Comparisons with simple token selection methods based on TF-IDF.
+
+**`R3:`** 
+
+---
+
+**`W4:`** The relevance to The Web Conference is limited.
+
+**`R4:`** Our work studies long-context embedding, a task closely related to Web search and Web content analysis. The Web contains extensive long-form content, including articles, reports, and technical documents. Identifying documents relevant to users' information needs is an important part of making this content searchable and accessible. Besides, the Best Paper at WWW 2023 [1] also focused on embedding-related research. We will further strengthen this connection in the camera-ready version.
+
+
+---
+
+**Q3:** How is the attention mask adapted to GritLM and NV-Embed?
+
+**A3:** 
+
+---
+
+Finally, we sincerely appreciate your comments and insightful feedback.
+
+# References
+
+`[1]` A Single Vector Is Not Enough: Taxonomy Expansion via Box Embeddings, WWW 2023
+
 
 # Reviewer TWRK
 
