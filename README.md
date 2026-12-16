@@ -2,7 +2,31 @@
 
 Thank you for your insightful comments. We will address your concerns below.
 
+# Weaknesses
+
+**`W1&Q1:`** Can the authors provide more direct evidence that tokens receiving higher attention are indeed more important for the final embedding quality?
+
+**`R1:`** 
+
 ---
+
+**`W2&Q2:`** It is unclear how well the method works with fixed settings across different backbones and tasks.
+
+**`R2:`** 
+
+---
+
+**`W3&:`** The paper could better clarify what makes this approach fundamentally different from existing prompt-based embedding and attention-based pooling methods.
+
+**`R3:`** 
+
+---
+
+Finally, we sincerely appreciate your comments and insightful feedback.
+
+
+
+
 
 # Reviewer 4Q2T
 
@@ -63,11 +87,9 @@ Thank you for your insightful comments. We will address your concerns below.
 
 ---
 
-**`W4:`** How are the conditional aspects in the conditional embedding tasks obtained?
+**`W5:`** Qualitative analysis of selected tokens is lacking.
 
-**`R4:`** For the semantic textual similarity task, we use the conditions provided with the dataset. For the clustering and triplet alignment tasks, we follow the condition settings used in prior work [1]. Note that all samples share the same condition information instead of using label-specific conditions. In addition, the conditions offer coarse-grained information, while the labels are fine-grained. 
-
-For example, given two texts ''The children are playing basketball'' and ''The children are playing soccer'', the conditions are *participants* and *sport*, rather than *children*, *basketball*, or *soccer*. These two texts are similar with respect to the *participants* condition, but dissimilar with respect to the *sport* condition.
+**`R5:`** 
 
 ---
 
