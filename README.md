@@ -1,3 +1,21 @@
+# Reviewer THve
+
+Thank you for your insightful comments. We will address your concerns below.
+
+---
+
+# Reviewer 4Q2T
+
+Thank you for your insightful comments. We will address your concerns below.
+
+---
+
+# Reviewer TWRK
+
+Thank you for your insightful comments. We will address your concerns below.
+
+---
+
 # Reviewer GQDC
 
 Thank you for your insightful comments. We will address your concerns below.
@@ -60,3 +78,5 @@ Finally, we sincerely appreciate your comments and insightful feedback.
 # References
 
 `[1]` Out-of-the-Box Conditional Text Embeddings from Large Language Models, arXiv:2504.16411
+
+
