@@ -89,6 +89,11 @@ Finally, we sincerely appreciate your comments and insightful feedback.
 
 Thank you for your insightful comments. We will address your concerns below.
 
+
+**Q6:** Add run counts/variance, unify the configuration reporting, and fix the notation.
+
+**A6:** Our method only involves inference, so the results are deterministic across runs. We follow the configurations described in Section 4.1. We do not extensively search over hyperparameters, so some configurations may yield better performance than others. We will also unify the notation throughout the paper.
+
 ---
 
 # Reviewer GQDC
