@@ -59,7 +59,7 @@ Thank you for your insightful comments. We will address your concerns below.
 
 ---
 
-**`W3 & Q2:`** Can the authors verify the effectiveness of SCSP by gradually adding irrelevant content to documents while keeping the relevant information unchanged?
+**`W3 & Q2:`** Can the authors verify SCSP by gradually adding irrelevant content to documents while keeping the relevant information unchanged?
 
 **`R3:`** 
 
