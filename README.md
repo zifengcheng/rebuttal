@@ -25,7 +25,7 @@ Thank you for your insightful comments. We will address your concerns below.
 
 **`W2&Q2:`** How sensitive is SCSP to the chunk size and selection ratio across different backbones and datasets?
 
-**`R2:`** Following your suggestion, we have added results for two backbones with a fixed chunk size of 512 and $\alpha = 1.75$ under an 8,192-token context length. 
+**`R2:`** Following your suggestion, we have added results for two backbones with a fixed chunk size of 512 and $\alpha = 1.75$ under an 8,192-token context length. The results demonstrate that a fixed hyperparameter configuration generalizes well across different datasets and backbones.
 
 | Method | Backbone | QMSum | 2WikiMQA | SumFD | NQA | MultiFieldQA | Avg |
 |---|---|---|---|---|---|---|---|
