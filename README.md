@@ -25,18 +25,18 @@ Thank you for your insightful comments. We will address your concerns below.
 
 **`W2&Q2:`** How sensitive is SCSP to the chunk size and selection ratio across different backbones and datasets?
 
-**`R2:`** Following your suggestion, we have added results for two backbones with a fixed chunk size of 512 and $\alpha = 1.75$ under an 8,192-token context length. The results demonstrate that a fixed hyperparameter configuration generalizes well across different datasets and backbones.
+**`R2:`** Following your suggestion, we have added results for two backbones with a fixed chunk size of 512 and $\alpha = 1.75$ under an 8,192-token context length. The results demonstrate that a fixed hyperparameter configuration generalizes well across different datasets, backbones, and methods.
 
 | Method | Backbone | QMSum | 2WikiMQA | SumFD | NQA | MultiFieldQA | Avg |
 |---|---|---|---|---|---|---|---|
-| Vanilla Mean |Mistral-7B-Instruct-v0.3| 26.67 | 25.92 | 58.04 | 5.39 | 46.18 | 32.44|
-| Vanilla Mean + Ours | |28.89 | 34.46 | 70.58 | 10.62 | 51.19 | 39.15 |
-| HTP | |25.36| 25.64 | 56.38 | 5.37 | 43.88 | 31.33|
-| HTP + Ours | | 28.60 | 32.78 | 69.99 | 8.83 | 48.62 | 37.76 |
+| Vanilla Mean | Mistral-7B-Instruct-v0.3 | 26.67 | 25.92 | 58.04 | 5.39 | 46.18 | 32.44 |
+| Vanilla Mean + Ours | | **28.89** | **34.46** | **70.58** | **10.62** | **51.19** | **39.15** |
+| HTP | | 25.36 | 25.64 | 56.38 | 5.37 | 43.88 | 31.33 |
+| HTP + Ours | | **28.60** | **32.78** | **69.99** | **8.83** | **48.62** | **37.76** |
 | Vanilla Mean | LLaMA-3.1-8B-Instruct | 27.04 | 19.76 | 54.39 | 7.50 | 47.83 | 31.30 |
-| Vanilla Mean + Ours | | 29.95 | 32.29 | 76.22 | 11.78 | 52.11 | 40.47 |
+| Vanilla Mean + Ours | | **29.95** | **32.29** | **76.22** | **11.78** | **52.11** | **40.47** |
 | HTP | | 15.73 | 8.93 | 41.48 | 2.97 | 26.97 | 19.21 |
-| HTP + Ours | | 21.13 | 13.42 | 45.28 | 4.57 | 29.00 | 22.68 |
+| HTP + Ours | | **21.13** | **13.42** | **45.28** | **4.57** | **29.00** | **22.68** |
 
 ---
 
